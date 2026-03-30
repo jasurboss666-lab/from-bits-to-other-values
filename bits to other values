@@ -1,0 +1,14 @@
+byte=int(input("enter the file size in bytes: "))
+unit=input("convert to byte, kbyte, mbyte, gbyte, tbyte: ")
+if unit=="byte":
+    print(byte)
+elif unit=="kbyte":
+    print(byte/2**10)
+elif unit=="mbyte":
+    print(byte/2**20)
+elif unit=="gbyte":
+    print(byte/2**30)
+elif unit=="tbyte":
+    print(byte/2**40)
+else:
+    print("invalid operation") 
